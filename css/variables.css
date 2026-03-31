@@ -1,0 +1,31 @@
+:root {
+    /* Base Design Tokens - Dark (Default) */
+    --bg-primary: #0a0a14;
+    --accent-blue: #00f3ff;
+    --accent-pink: #ff00ff;
+    --glass-bg: rgba(255, 255, 255, 0.07);
+    --glass-border: rgba(0, 243, 255, 0.2);
+    --gradient-purple-cyan: linear-gradient(135deg, #8b5cf6, #06b6d4);
+    --gradient-pink-orange: linear-gradient(135deg, #ff00ff, #ff6b35);
+    --text-primary: #ffffff;
+    --text-secondary: #a0a0a0;
+    --shadow-glow: 0 0 20px rgba(0, 243, 255, 0.5);
+    --shadow-neumorphic: 8px 8px 16px rgba(0, 0, 0, 0.3), -8px -8px 16px rgba(255, 255, 255, 0.05);
+    --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    --font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Light Theme Design Tokens */
+[data-theme="light"] {
+    --bg-primary: #f0f4f8;
+    --accent-blue: #0077b6;
+    --accent-pink: #d81159;
+    --glass-bg: rgba(255, 255, 255, 0.8);
+    --glass-border: rgba(0, 119, 182, 0.3);
+    --gradient-purple-cyan: linear-gradient(135deg, #4361ee, #4cc9f0);
+    --gradient-pink-orange: linear-gradient(135deg, #f72585, #ff6b35);
+    --text-primary: #101820;
+    --text-secondary: #4a5568;
+    --shadow-glow: 0 0 15px rgba(0, 119, 182, 0.2);
+    --shadow-neumorphic: 8px 8px 16px rgba(163, 177, 198, 0.6), -8px -8px 16px rgba(255, 255, 255, 1);
+}
